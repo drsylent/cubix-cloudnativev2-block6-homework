@@ -38,7 +38,7 @@ spec:
           - name: {{ .name }}
             value: {{ .value | quote }}
           {{- end }}
-          - name: SPRING_PROFILES_ACTIVE
+          - name: APP_LOGGING_MODE
             value: "{{ required "Logging mode must be set in Values (loggingMode), one of: stdout, stdout-json, file, file-json" .Values.loggingMode }}"
           - name: SERVER_PORT
             value: "8080"
